@@ -90,6 +90,11 @@ process -k Steam.exe
 process -k RadeonSettings.exe
 process -k amdow.exe
 process -k sqlwriter.exe
+:: srsly these can be a brat if a borken buggy driver version - a service will restart them:
+process -k NVDisplay.Container.exe
+process -k NVDisplay.Container.exe
+process -k NVDisplay.Container.exe
+process -k NVDisplay.Container.exe
 :: Adobe CC-related processes:
 process -k "Adobe Desktop Service.exe"
 process -k AdobeICPbroker.exe
