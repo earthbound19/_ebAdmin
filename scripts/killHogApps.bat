@@ -13,102 +13,82 @@
 :: TO DO: Find the exact name of the FlashP* / FlashU* executables and use the found name to terminate those.
 :: I am experimenting with disabling the secondary logon service, "seclogon."
 :: Also, it may be more secure to disable the network list service, "netprofm."
-sc stop tvnserver
-sc stop Everything
-sc stop "Bonjour Service"
-sc stop "iPod Service"
+:: noy nein bad services hate stop stop please maybe:
+sc stop "AMD External Events Utility"
 sc stop "Apple Mobile Device Service"
-sc stop SbieSvc
-sc stop PcaSvc
-sc stop AeLookupSvc
-sc stop fdPHost
-sc stop FDResPub
-sc stop RpcSs
-sc stop RpcEptMapper
-sc stop ss_conn_service
-sc stop ss_conn_service2
-sc stop VSStandardCollectorService150
-:: sc stop MBAMScheduler
-:: sc stop MBAMService
-sc stop wscsvc
-sc stop mi-raysat_3dsmax2013_64
-sc stop LMS
-sc stop jhi_service
-sc stop "Intel(R) Capability Licensing Service Interface"
-:: IT SEEMS that one of the following services, as of 09/25/2017, causes explorer.exe to hang when you attempt to delete a junction; as stopping all the following services eliminates the problem:
-sc stop PSI_SVC_2_x64
-sc stop PSI_SVC_2
-sc stop DbxSvc
-sc stop mi-raysat_3dsmax2013_32
-sc stop ProtexisLicensing
-sc stop RemoteSolverDispatcher
-sc stop VMwareHostd
-sc stop VMAuthdService
-sc stop VMnetDHCP
-sc stop "VMware NAT Service"
-sc stop VMUSBArbService
-sc stop AGSService
-sc stop AGMService
-sc stop SwitchBoard
-sc stop AdobeUpdateService
 sc stop "Bonjour Service"
-sc stop MMCSS
-sc stop sppsvc
-sc stop TabletInputService
-sc stop gupdate
-:: SC DELETE gupdate
+sc stop "Intel(R) Capability Licensing Service Interface"
+sc stop "iPod Service"
+sc stop AdobeUpdateService
+sc stop AeLookupSvc
+sc stop AGMService
+sc stop AGSService
+sc stop BEService
 sc stop BrYNSvc
 sc stop bthserv
-sc stop "AMD External Events Utility"
+sc stop Everything
+sc stop fdPHost
+sc stop FDResPub
+sc stop gupdate
+sc stop jhi_service
+sc stop LMS
+sc stop mi-raysat_3dsmax2013_64
+sc stop MMCSS
+sc stop PcaSvc
+sc stop PSI_SVC_2
+sc stop PSI_SVC_2_x64
+sc stop RpcEptMapper
+sc stop RpcSs
+sc stop SbieSvc
+sc stop ss_conn_service
+sc stop ss_conn_service2
+sc stop SwitchBoard
+sc stop tvnserver
+sc stop VSStandardCollectorService150
 sc stop WerSvc
-sc stop BEService
-sc DELETE BEService
-process -k ducservice
+sc stop wscsvc
+:: noy bad hate no nein bad processes maybe
 process -k amdacpusrsvc
-process -k sizer.exe
-process -k iexplore.exe
-process -k dropbox.exe
-process -k DropboxUpdate.exe
-process -k greenshot.exe
-process -k robotaskbaricon.exe
-REM process -k DisplayFusionHookApp64.exe
-REM process -k DisplayFusionHookApp32.exe
-REM process -k DisplayFusion.exe
+process -k amdow.exe
+process -k ApplePhotoStreams.exe
+process -k BrStMonW.exe
 process -k CCC.exe
 process -k COCIManager.exe
-process -k slack.exe
-process -k secd.exe
-process -k iTunesHelper.exe
-process -k BrStMonW.exe
-process -k vmware-usbarbitrator64.exe
-process -k uTorrent.exe
+process -k dropbox.exe
+process -k DropboxUpdate.exe
+process -k ducservice
+process -k greenshot.exe
 process -k iCloudDrive.exe
-process -k ApplePhotoStreams.exe
 process -k iCloudServices.exe
-process -k steamwebhelper.exe
-process -k Steam.exe
+process -k iexplore.exe
+process -k iTunesHelper.exe
+process -k NVDisplay.Container.exe		:: srsly it can be a brat if a borken driver version as of 2026-11-29
+process -k NVDisplay.Container.exe		:: srsly it can be a brat if a borken driver version as of 2026-11-29
+process -k NVDisplay.Container.exe		:: srsly it can be a brat if a borken driver version as of 2026-11-29
 process -k RadeonSettings.exe
-process -k amdow.exe
+process -k robotaskbaricon.exe
+process -k secd.exe
+process -k sizer.exe
+process -k slack.exe
 process -k sqlwriter.exe
-:: srsly these can be a brat if a borken buggy driver version - a service will restart them:
-process -k NVDisplay.Container.exe
-process -k NVDisplay.Container.exe
-process -k NVDisplay.Container.exe
-process -k NVDisplay.Container.exe
+process -k Steam.exe
+process -k steamwebhelper.exe
+process -k uTorrent.exe
+process -k vmware-usbarbitrator64.exe
 :: Adobe CC-related processes:
+process -k "Adobe CEF Helper.exe"
 process -k "Adobe Desktop Service.exe"
 process -k AdobeICPbroker.exe
-process -k CoreSync.exe
-process -k CCXprocess.exe
 process -k CCLibrary.exe
-process -k "Adobe CEF Helper.exe"
-process -k upd.exe
-process -k keybase.exe
-process -k jusched.exe
+process -k CCXprocess.exe
 process -k cnext.exe
+process -k CoreSync.exe
+process -k crashpad_handler.exe
 process -k discord.exe
 process -k GoogleDriveFS.exe
-process -k crashpad_handler.exe
+process -k jusched.exe
+process -k keybase.exe
 process -k msedge.exe
-process -k OfficeClickToRun.exe
 process -k OfficeC2RClient.exe
+process -k OfficeClickToRun.exe
+process -k upd.exe
