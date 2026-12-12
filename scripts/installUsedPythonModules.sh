@@ -32,6 +32,7 @@ global_hotkeys
 more_itertools
 numpy
 openpyxl
+osc_gen
 pathlib
 pillow
 pyautogui
@@ -44,6 +45,7 @@ scikit-learn
 scipy
 scour
 screeninfo
+soundfile
 spectra
 spotipy
 truststore
