@@ -15,6 +15,7 @@ echo         where cl
 echo     -- and ENTER.
 echo  3. Ensure your intended Python 3.14 is active or first in PATH.
 echo     This script will show the exact interpreter and install target.
+echo  4. Ensure git is installed and in your PATH.
 echo  4. Run this script from a directory owned and controlled
 echo     by your current account, not a protected OS folder.
 echo ==================================================
