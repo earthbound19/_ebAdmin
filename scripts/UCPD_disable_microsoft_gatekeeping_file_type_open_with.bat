@@ -30,7 +30,7 @@
 ::        Expected: EnableUCPD  REG_DWORD  0x0
 ::
 ::     4) driverquery | findstr /i UCPD
-::        Expected: no output  (UCPD.sys not loaded = protection off)
+::        Expected: shows Disabled Stopped (not loaded)
 :: ============================================================
 :: CODE
 @echo off
